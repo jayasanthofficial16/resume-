@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jayasanth Resume</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            padding:30px;
+            color:#222;
+        }
+
+        .resume{
+            max-width:1000px;
+            margin:auto;
+            background:#fff;
+            border-radius:12px;
+            overflow:hidden;
+            box-shadow:0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .header{
+            background:linear-gradient(135deg,#2563eb,#1e40af);
+            color:white;
+            padding:35px;
+            text-align:center;
+        }
+
+        .header h1{
+            font-size:38px;
+            letter-spacing:1px;
+            margin-bottom:10px;
+        }
+
+        .header p{
+            margin:5px 0;
+            font-size:15px;
+        }
+
+        .header a{
+            color:#dbeafe;
+            text-decoration:none;
+        }
+
+        .container{
+            display:grid;
+            grid-template-columns: 35% 65%;
+        }
+
+        .left{
+            background:#f8fafc;
+            padding:30px;
+            border-right:1px solid #ddd;
+        }
+
+        .right{
+            padding:30px;
+        }
+
+        h2{
+            font-size:20px;
+            color:#1e40af;
+            margin-bottom:15px;
+            border-bottom:2px solid #1e40af;
+            padding-bottom:6px;
+        }
+
+        .section{
+            margin-bottom:30px;
+        }
+
+        ul{
+            padding-left:20px;
+        }
+
+        li{
+            margin-bottom:10px;
+            line-height:1.5;
+        }
+
+        .edu-box,
+        .project-box,
+        .cert-box{
+            margin-bottom:20px;
+        }
+
+        .title{
+            font-weight:bold;
+            font-size:17px;
+            color:#111827;
+        }
+
+        .subtitle{
+            color:#4b5563;
+            margin-top:4px;
+            margin-bottom:6px;
+        }
+
+        .date{
+            color:#2563eb;
+            font-size:14px;
+            margin-bottom:8px;
+        }
+
+        .skills span{
+            display:inline-block;
+            background:#dbeafe;
+            color:#1e3a8a;
+            padding:8px 12px;
+            border-radius:20px;
+            margin:5px;
+            font-size:14px;
+            font-weight:bold;
+        }
+
+        .summary{
+            line-height:1.7;
+            color:#374151;
+        }
+
+        @media(max-width:768px){
+            .container{
+                grid-template-columns:1fr;
+            }
+
+            .left{
+                border-right:none;
+                border-bottom:1px solid #ddd;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume">
+
+        <div class="header">
+            <h1>JAYASANTH S</h1>
+
+            <p>📍 Pollachi</p>
+            <p>📞 8754950237</p>
+            <p>📧 jayasanth0237@gmail.com</p>
+
+            <p>
+                🔗 
+                <a href="https://www.linkedin.com/in/jayasanth-s-a3b68a311/" target="_blank">
+                    LinkedIn Profile
+                </a>
+            </p>
+        </div>
+
+        <div class="container">
+
+            <!-- LEFT SIDE -->
+            <div class="left">
+
+                <div class="section">
+                    <h2>Technical Skills</h2>
+
+                    <div class="skills">
+                        <span>Python</span>
+                        <span>C</span>
+                        <span>Java</span>
+                        <span>React</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>MySQL</span>
+                        <span>PostgreSQL</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Linux</span>
+                        <span>AWS</span>
+                        <span>Azure</span>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Cloud Technologies</h2>
+
+                    <ul>
+                        <li>Auto Backup in S3</li>
+                        <li>Static Web Hosting</li>
+                        <li>Video Streaming using Analyzer</li>
+                        <li>Netflix Demo Website</li>
+                        <li>Explore core data concepts</li>
+                        <li>Explore data roles and services</li>
+                        <li>Explore relational data concepts</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Languages</h2>
+
+                    <ul>
+                        <li>English</li>
+                        <li>Malayalam</li>
+                        <li>Telugu</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Strengths</h2>
+
+                    <ul>
+                        <li>Quick Learner</li>
+                        <li>Team Player</li>
+                        <li>Problem Solving</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="right">
+
+                <div class="section">
+                    <h2>Summary</h2>
+
+                    <p class="summary">
+                        Results-oriented developer with hands-on experience in building
+                        responsive web applications using React and a strong foundation
+                        in backend and database concepts. Proficient with Git, GitHub,
+                        Linux, MySQL, and PostgreSQL, supported by certifications in SQL,
+                        Excel, Power BI, HTML, and CSS. Possesses foundational cloud
+                        knowledge in AWS and Azure, including static web hosting,
+                        S3 backups, and core data services.
+                    </p>
+                </div>
+
+                <div class="section">
+                    <h2>Education</h2>
+
+                    <div class="edu-box">
+                        <div class="title">
+                            Bachelor of Technology - Artificial Intelligence and Data Science
+                        </div>
+
+                        <div class="subtitle">
+                            Rathinam Technical Campus, Coimbatore
+                        </div>
+
+                        <div class="date">
+                            Jun 2024 - May 2028 | CGPA: 7.32
+                        </div>
+                    </div>
+
+                    <div class="edu-box">
+                        <div class="title">
+                            HSC
+                        </div>
+
+                        <div class="subtitle">
+                            Palanigounder Higher Secondary School, Pollachi
+                        </div>
+
+                        <div class="date">
+                            2022 - 2024 | 70%
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="section">
+                    <h2>Project</h2>
+
+                    <div class="project-box">
+
+                        <div class="title">
+                            Simple E-commerce Website (React)
+                        </div>
+
+                        <div class="date">
+                            Sep 2025
+                        </div>
+
+                        <ul>
+                            <li>Built frontend using React</li>
+                            <li>Implemented product listing functionality</li>
+                            <li>Implemented shopping cart functionality</li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Certifications</h2>
+
+                    <div class="cert-box">
+                        <ul>
+                            <li>Excel Fundamentals for Data Analysis – Coursera (2025)</li>
+                            <li>Introduction to Git and GitHub – Coursera (2025)</li>
+                            <li>Power BI Fundamentals – Coursera (2025)</li>
+                            <li>HTML & CSS Crash Course – Coursera (2024)</li>
+                            <li>Become an SQL Developer – SimpliLearn (2024)</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
